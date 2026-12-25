@@ -10,7 +10,7 @@
 
 ## About me
 
-I'm a researcher and systems/software developer. I like taking things apart, and then building them again from the ground up, to understand how they actually work.
+I'm an aspiring computer science researcher and systems software developer. I like taking things apart, and then building them again from the ground up, to understand how they actually work.
 
 Right now I'm working on **ORIXIN OS**.
 
